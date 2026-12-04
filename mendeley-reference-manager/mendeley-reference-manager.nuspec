@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2011/08/nuspec.xsd">
   <metadata>
     <id>mendeley-reference-manager</id>
-    <version>2.151.0</version>
+    <version>2.153.0</version>
     <title>Mendeley Reference Manager</title>
     <authors>Mendeley Ltd.</authors>
     <owners>Adri</owners>
@@ -19,23 +19,28 @@
     <summary>Considerable time and effort can be spent building and organizing your reference library, finding your references and notes when you need them and formatting citations correctly. The new Mendeley Reference Manager helps simplify these tasks, leaving you time to focus on achieving your goals.</summary>
     <releaseNotes>
 
-## Mendeley Reference Manager v2.151.0
+## Mendeley Reference Manager v2.153.0
 
 We have:
 
-- updated the Mendeley Premium link in Account &amp; Help to “Upgrade Your
-      Plan”, with a new link
-- updated the Upgrade button in Reading Assistant, shown when you have used
-      all your free questions, to take you to the LeapSpace plan page
-- branded Reading Assistant as a LeapSpace feature, with the disclaimer
-      moved to the bottom and a Learn more button that now points to Reading
-      Assistant
+- added notices where content is AI-generated
 
 
 We have fixed:
 
-- Reading Assistant not always stopping you from asking questions after you
-      had used your question limit
+- Ask My Library letting you send a question made up only of spaces, then
+      showing a system error
+- Reading Assistant showing links in an answer, such as an author's
+      email address, as citation buttons
+- a failed bulk "Mark as read" marking the references as
+      favourites
+- the group "Delete permanently" button and its confirmation
+      button having the same name for screen reader users
+- pasting formatted text, such as code or strikethrough, into a General note
+      losing the note and then crashing the app
+- large gaps between pages, and missing page footers, in the reader for some
+      PDFs
+- BibTeX export breaking when a reference contained a backslash
 
 
 ## Support
@@ -47,12 +52,12 @@ We have fixed:
       [our blog](http://blog.mendeley.com/).
 
 
-Released: 02 November 2026
+Released: 04 December 2026
 
 
 
 
-**Full changelog:** [https://www.mendeley.com/release-notes-reference-manager/v2.151.0](https://www.mendeley.com/release-notes-reference-manager/v2.151.0) </releaseNotes>
+**Full changelog:** [https://www.mendeley.com/release-notes-reference-manager/v2.153.0](https://www.mendeley.com/release-notes-reference-manager/v2.153.0) </releaseNotes>
     <tags>mendeley reference manager citation bibliography</tags>
     <projectSourceUrl>https://github.com/Mendeley</projectSourceUrl>
     <packageSourceUrl>https://github.com/A-d-r-i/update_choco_packages/tree/main/mendeley-reference-manager</packageSourceUrl>
