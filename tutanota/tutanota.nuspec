@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2011/08/nuspec.xsd">
   <metadata>
     <id>tutanota</id>
-    <version>373.261126.0</version>
+    <version>375.261202.1</version>
     <title>Tutanota</title>
     <authors>Tutao GmbH</authors>
     <owners>Adri</owners>
@@ -17,29 +17,37 @@ With end-to-end encryption and 2FA, your emails have never been more secure. The
 **Please Note**: This is an automatically updated package. If you find it is out of date by more than a day or two, please contact the maintainer(s) and let them know the package is no longer updating correctly.</description>
     <summary>Tutanota is an email client with a strong focus on security and privacy that lets you encrypt emails on all your devices.</summary>
     <releaseNotes># What's new
-- direct feedback functionality for paying customers
+ - Spam filter settings for a stricter spam filter
+ - Option to export emails with folder structure
+ - Multiple custom signatures
+ - Company signature with template fields for businesses
+ - Inbox rules for shared mailboxes
+ - Mail address drag and drop between recipient fields in mail editor
+ - Autoresponder for shared mailboxes
+ - Option to change sender address between user addresses and shared mailbox addresses in mail editor
+ - Text colour option in rich text editors
 
-# Bugfixes
- - Cannot send external secure emails due to confirmation dialog shown behind progress dialog [#11874](https://github.com/tutao/tutanota/issues/11874)
- - fix some errors in the subscription view and upgrade process
- - alarms sometimes not going off as scheduled [#11706](https://github.com/tutao/tutanota/issues/11706)
+# Bugfixes and Improvements
+ - Lazy session key resolution [#11918](https://github.com/tutao/tutanota/issues/11918)
+ - Fixed issues with date parsing in imported mails using One-Click Migration
+ - Calendar failing to load because of invalid endValue [#11881](https://github.com/tutao/tutanota/issues/11881)
+ - Out of office notification does not display nicely on mobile [#11332](https://github.com/tutao/tutanota/issues/11332)
 
 # Milestone
-https://github.com/tutao/tutanota/milestone/471?closed=1
-
+https://github.com/tutao/tutanota/milestone/472?closed=1
 
 # Asset Checksums (SHA256)
 **tutanota-desktop-linux.AppImage:**
-e8e760444f0be018a34434c27d6cf0bfffadfcc059385f5b3302ef95e483f0e4
+5a0f706835582ff4226b822379afd151553c986b3a8caf8b1c12a725b33fc1aa
 
 **tutanota-desktop-win.exe:**
-5cdbbeddc4b92d250478860c2e96a9ae59bd3d71dc7b2ecbd23a16a7d6c6b06c
+b02e9ed18978f1f91629780d3e928f246314f9d8b8af7863c495b2927c28226f
 
 **tutanota-desktop-mac.dmg:**
-8aeda01c4ed5b4f7342e457b4c392b931597bfab69152289180aecc6158846ee
+af50b3a057ed75446893d5a698e57d9deaae8779082e1309a9c89c3e6545632d
 
-**tutanota-desktop-373.261126.0-unpacked-linux.tar.gz**
-5ba83724197a55ca88cb0015ade7ab389cb4ddcfd27f83f1cb66fa7829ec728d</releaseNotes>
+**tutanota-desktop-375.261202.1-unpacked-linux.tar.gz**
+70cb46f82d13f9a4663026a6535c3d9db6edc3c0768c810e92bcadaa97764b6e</releaseNotes>
     <tags>tutanota email calendar secure private encryption</tags>
     <projectSourceUrl>https://github.com/tutao/tutanota</projectSourceUrl>
     <packageSourceUrl>https://github.com/A-d-r-i/update_choco_packages/tree/main/tutanota</packageSourceUrl>
