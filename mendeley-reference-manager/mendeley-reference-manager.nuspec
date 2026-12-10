@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2011/08/nuspec.xsd">
   <metadata>
     <id>mendeley-reference-manager</id>
-    <version>2.153.0</version>
+    <version>2.154.0</version>
     <title>Mendeley Reference Manager</title>
     <authors>Mendeley Ltd.</authors>
     <owners>Adri</owners>
@@ -19,28 +19,23 @@
     <summary>Considerable time and effort can be spent building and organizing your reference library, finding your references and notes when you need them and formatting citations correctly. The new Mendeley Reference Manager helps simplify these tasks, leaving you time to focus on achieving your goals.</summary>
     <releaseNotes>
 
-## Mendeley Reference Manager v2.153.0
+## Mendeley Reference Manager v2.154.0
 
 We have:
 
-- added notices where content is AI-generated
+- added features to support compliance with the EU AI Act
 
 
 We have fixed:
 
-- Ask My Library letting you send a question made up only of spaces, then
-      showing a system error
-- Reading Assistant showing links in an answer, such as an author's
-      email address, as citation buttons
-- a failed bulk "Mark as read" marking the references as
-      favourites
-- the group "Delete permanently" button and its confirmation
-      button having the same name for screen reader users
-- pasting formatted text, such as code or strikethrough, into a General note
-      losing the note and then crashing the app
-- large gaps between pages, and missing page footers, in the reader for some
-      PDFs
-- BibTeX export breaking when a reference contained a backslash
+- double-clicking a reference's star, or a group reference's flag,
+      setting it and immediately undoing it, and opening the reference's PDF
+- the search box in the reader showing the last search term when you reopen
+      it, but not searching it when you press Enter
+- search results opening a reference's first PDF instead of the PDF the
+      matching text came from
+- search saying there were no results, instead of that your library is being
+      indexed, while a newly downloaded PDF was still being indexed
 
 
 ## Support
@@ -52,12 +47,12 @@ We have fixed:
       [our blog](http://blog.mendeley.com/).
 
 
-Released: 04 December 2026
+Released: 10 December 2026
 
 
 
 
-**Full changelog:** [https://www.mendeley.com/release-notes-reference-manager/v2.153.0](https://www.mendeley.com/release-notes-reference-manager/v2.153.0) </releaseNotes>
+**Full changelog:** [https://www.mendeley.com/release-notes-reference-manager/v2.154.0](https://www.mendeley.com/release-notes-reference-manager/v2.154.0) </releaseNotes>
     <tags>mendeley reference manager citation bibliography</tags>
     <projectSourceUrl>https://github.com/Mendeley</projectSourceUrl>
     <packageSourceUrl>https://github.com/A-d-r-i/update_choco_packages/tree/main/mendeley-reference-manager</packageSourceUrl>
