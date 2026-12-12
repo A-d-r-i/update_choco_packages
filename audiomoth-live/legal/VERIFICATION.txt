@@ -6,12 +6,12 @@ The installer have been downloaded from their official github repository listed 
 and can be verified like this:
 
 1. Download the following installer:
-  Version 1.1.4 : <https://github.com/OpenAcousticDevices/AudioMoth-Live-App/releases/download/1.1.4/AudioMothLiveAppSetup1.1.4.exe>
+  Version 1.1.5 : <https://github.com/OpenAcousticDevices/AudioMoth-Live-App/releases/download/1.1.5/AudioMothLiveAppSetup1.1.5.exe>
 2. You can use one of the following methods to obtain the checksum
   - Use powershell function 'Get-Filehash'
   - Use chocolatey utility 'checksum.exe'
 
   checksum type: SHA256
-  checksum: 6AB365A3EDB8B0130AD401ED8862372FDD65684D51AD6472FA1597E19AC98250
+  checksum: E3DCC9653B156E5435E56C7FC4ECAD8C17179792B01F0AF3BF55160CF7C1D9EF
 
 File 'LICENSE.txt' is obtained from <https://raw.githubusercontent.com/OpenAcousticDevices/AudioMoth-Live-App/master/LICENSE> 
