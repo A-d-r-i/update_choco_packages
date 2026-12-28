@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2011/08/nuspec.xsd">
   <metadata>
     <id>sengi</id>
-    <version>1.8.0</version>
+    <version>1.9.0</version>
     <title>Sengi</title>
     <authors>Nicolas Constant (and contributors)</authors>
     <owners>Adri</owners>
@@ -22,8 +22,21 @@ It is released as a **browser webapp** and also packaged as an **cross-platform 
 
 **Please Note**: This is an automatically updated package. If you find it is out of date by more than a day or two, please contact the maintainer(s) and let them know the package is no longer updating correctly.</description>
     <summary>A FLOSS multi-account Mastodon and Pleroma desktop client.</summary>
-    <releaseNotes>### Added 
-* Language auto-detection support</releaseNotes>
+    <releaseNotes>## Changelog
+
+### Added 
+* MacOS Arm64 release
+* Linux Flatpak release
+
+### Changed
+* Updated to Electron 45.8.2
+
+
+## Support the project!
+
+The easiest way to support the project is to become a [Patreon](https://www.patreon.com/nicolasconstant).
+
+But any other kind of support (code, time, etc) will help Sengi becoming better!</releaseNotes>
     <tags>sengi mastodon pleroma desktop client</tags>
     <projectSourceUrl>https://github.com/NicolasConstant/sengi-electron</projectSourceUrl>
     <packageSourceUrl>https://github.com/A-d-r-i/update_choco_packages/tree/main/sengi</packageSourceUrl>
