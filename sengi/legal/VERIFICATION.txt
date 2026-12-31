@@ -6,12 +6,12 @@ The installer have been downloaded from their official github repository listed 
 and can be verified like this:
 
 1. Download the following installer:
-  Version 1.9.0 : <https://github.com/NicolasConstant/sengi-electron/releases/download/v1.9.0/Sengi-1.9.0-win.exe>
+  Version 1.10.0 : <https://github.com/NicolasConstant/sengi-electron/releases/download/v1.10.0/Sengi-1.10.0-win.exe>
 2. You can use one of the following methods to obtain the checksum
   - Use powershell function 'Get-Filehash'
   - Use chocolatey utility 'checksum.exe'
 
   checksum type: SHA256
-  checksum: 6F2D695BC358E37886EF7B0E530758A4F211FD3E0E932B792A2A0341939844FC
+  checksum: 47D0D5B157E1B1EF60751F9944001319D759EB83977605F463B23DBC1F0507E0
 
 File 'LICENSE.txt' is obtained from <https://raw.githubusercontent.com/NicolasConstant/sengi-electron/master/LICENSE> 
